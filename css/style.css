@@ -1,0 +1,134 @@
+@-webkit-keyframes bg {
+  0% {
+    background: linear-gradient(lightblue, plum, aquamarine, aqua);
+  }
+
+  25% {
+    background: linear-gradient(plum, aquamarine, aqua, lightblue);
+  }
+
+  50% {
+    background: linear-gradient(aquamarine, aqua, lightblue, plum);
+  }
+
+  75% {
+    background: linear-gradient(aqua, lightblue, plum, aquamarine);
+  }
+
+  100% {
+    background: linear-gradient(lightblue, plum, aquamarine, aqua);
+  }
+}
+
+@keyframes bg {
+  0% {
+    background: linear-gradient(lightblue, plum, aquamarine, aqua);
+  }
+
+  25% {
+    background: linear-gradient(plum, aquamarine, aqua, lightblue);
+  }
+
+  50% {
+    background: linear-gradient(aquamarine, aqua, lightblue, plum);
+  }
+
+  75% {
+    background: linear-gradient(aqua, lightblue, plum, aquamarine);
+  }
+
+  100% {
+    background: linear-gradient(lightblue, plum, aquamarine, aqua);
+  }
+}
+
+body {
+  -webkit-animation: bg 4s linear infinite;
+          animation: bg 4s linear infinite;
+  /* background-color: #009788; */
+  font-family: "Raleway", sans-serif;
+  text-align: center;
+  min-height: 100vh;
+}
+
+
+.container {
+  width: 100%;
+  padding-bottom: 20vh;
+}
+
+p {
+  /* color: white; */
+  font-size: 10vw;
+}
+
+#clock {
+  width: 100%;
+  text-align: center;
+}
+
+#progressBarContainer {
+  transform: rotate(180deg);
+}
+
+.buttonSection {
+  width: 100%;
+  padding-top: 3rem;
+}
+
+.roundButton {
+  border-radius: 50%;
+  background-color: darkblue;
+  color: lightgreen;
+  border: 0;
+  width: 5rem;
+  height: 5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border: 2px solid #000;
+  transition: all .5s;
+}
+
+.roundButton:is(:hover, :focus) {
+  background-color: lightblue;
+  color: purple;
+}
+
+.roundButton:active {
+  -webkit-filter: brightness(1.2);
+          filter: brightness(1.2);
+}
+
+.button1 {
+  float: left;
+  width: 49%;
+}
+
+.button2 {
+  float: right;
+  width: 49%;
+}
+
+.selector {
+  background-color: rebeccapurple;
+  color: pink;
+  padding: .8rem 1.4rem .9rem .8rem;
+  width: 30%;
+  border-radius: .5rem;
+  -moz-appearance: none;
+  -webkit-appearance: none;
+  appearance: none;
+  font-size: 1rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all .5s;
+}
+
+.selector:is(:hover, :focus) {
+  background-color: purple;
+}
+
+.selector:active {
+  -webkit-filter: brightness(1.2);
+          filter: brightness(1.2);
+}
